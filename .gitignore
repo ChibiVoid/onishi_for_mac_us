@@ -1,0 +1,12 @@
+# Karabiner auto-generated and working files
+dist/
+karabiner_backup_*.json
+*_shifted.json
+*_modified.json
+
+# Optional: If karabiner.json in this folder is just a backup of the live config, ignore it too.
+# karabiner.json
+
+# Mac system files
+.DS_Store
+__pycache__/
